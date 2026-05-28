@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Convertor Temperaturi</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>🌡️ Convertor Temperaturi</h1>
+
+
+        <input type="number" id="valoare" placeholder="Introdu temperatura...">
+
+
+        <select id="tipConversie">
+            <option value="cToF">Celsius → Fahrenheit</option>
+            <option value="fToC">Fahrenheit → Celsius</option>
+            <option value="cToK">Celsius → Kelvin</option>
+            <option value="kToC">Kelvin → Celsius</option>
+        </select>
+
+
+        <button onclick="converteste()">Converteste</button>
+
+
+        <div id="rezultat"></div>
+    </div>
+
+ 
+    <script src="script.js"></script>
+</body>
+</html>
